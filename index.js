@@ -38,11 +38,11 @@ const user = {
   age,
   city,
   email,
+  getInfo() {
+    return `${this.name} is ${this.age} years old and lives in ${this.city}`;
+  },
 };
 
-user.getInfo = function () {
-  return `${name} is ${age} years old and lives in ${city}`;
-};
 console.log(user.getInfo());
 
 // Завдання 3. Управління замовленням
